@@ -99,6 +99,11 @@
       </dependency>
       <dependency>
         <groupId>us.bringardner.parley</groupId>
+        <artifactId>parley-nfs</artifactId>
+        <version>${project.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>us.bringardner.parley</groupId>
         <artifactId>parley-mail</artifactId>
         <version>${project.version}</version>
       </dependency>
@@ -145,6 +150,16 @@
       <dependency>
         <groupId>us.bringardner.parley</groupId>
         <artifactId>parley-files-webdav</artifactId>
+        <version>${project.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>us.bringardner.parley</groupId>
+        <artifactId>parley-files-nfs</artifactId>
+        <version>${project.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>us.bringardner.parley</groupId>
+        <artifactId>parley-files-vfs</artifactId>
         <version>${project.version}</version>
       </dependency>
       
