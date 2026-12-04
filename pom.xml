@@ -204,6 +204,11 @@
         <artifactId>bringardner-swing-widgets</artifactId>
         <version>${bringardner-swing-widgets.version}</version>
       </dependency>
+      <dependency>
+        <groupId>us.bringardner</groupId>
+        <artifactId>parley-fsh-dap</artifactId>
+        <version>${project.version}</version>
+      </dependency>
     </dependencies>
   </dependencyManagement>
 </project>
