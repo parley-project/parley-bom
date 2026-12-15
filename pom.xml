@@ -124,6 +124,11 @@
       </dependency>
       <dependency>
         <groupId>us.bringardner.parley</groupId>
+        <artifactId>parley-mqtt</artifactId>
+        <version>${project.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>us.bringardner.parley</groupId>
         <artifactId>parley-mail</artifactId>
         <version>${project.version}</version>
       </dependency>
