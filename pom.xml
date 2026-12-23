@@ -23,7 +23,7 @@
 
   Each BOM release is a tested-together set. Release a new BOM whenever any module
   version below changes. Lists ONLY the author's own artifacts (Parley modules and the widget libraries) - never third-party ones,
-  and never applications built on Parley (parley-files-viewer, fsh, parley-fsh-studio), which nothing depends on.
+  and never desktop applications built on Parley (parley-files-viewer, fsh, parley-fsh-studio), which nothing depends on.
 -->
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -94,6 +94,11 @@
       </dependency>
       <dependency>
         <groupId>us.bringardner.parley</groupId>
+        <artifactId>parley-iam</artifactId>
+        <version>${project.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>us.bringardner.parley</groupId>
         <artifactId>parley-iam-registry-jdbc</artifactId>
         <version>${project.version}</version>
       </dependency>
@@ -131,6 +136,11 @@
       <dependency>
         <groupId>us.bringardner.parley</groupId>
         <artifactId>parley-mqtt</artifactId>
+        <version>${project.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>us.bringardner.parley</groupId>
+        <artifactId>parley-irc</artifactId>
         <version>${project.version}</version>
       </dependency>
       <dependency>
